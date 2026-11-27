@@ -1,0 +1,194 @@
+/* basic reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+    font-family: serif;
+
+}
+
+.con{
+    background-color: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px black;
+    width: 100%;
+    max-width: 600px;
+    overflow: hidden;
+    position: relative;
+
+}
+
+/* screen */
+
+.screen{
+    display:none;
+    padding: 2rem;
+    text-align: center;
+
+}
+
+.screen.active {
+display: block;
+}
+
+/* start screen */
+
+#startscreen h1{
+    color: #bf2020;
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+
+}
+
+#startp{
+    color: black;
+}
+
+#quizheader{
+    margin-bottom: 2rem;
+}
+
+#qtext{
+    color: red;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+
+}
+
+.quizinfo{
+    display: flex;
+    justify-content: space-between;
+    color: #666;
+
+    margin-bottom: 10px;
+}
+
+.answercon{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.answerbtn{
+    background-color: wheat;
+    color: gray;
+    bottom: 2px solid tan;
+    border-radius: 10px;
+    padding: 1rem;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.answerbtn:hover{
+  background-color: tan;
+  border-color: bisque;
+
+}
+
+.answerbtn.correct{
+    background-color: lightgreen;
+    border-color:lime ;
+    color: darkgreen;
+}
+
+.answerbtn.incorrect{
+    background-color: lightpink;
+    border-color: rgb(216, 117, 117) ;
+    color: darkred;
+}
+
+.progressbar{
+    height: 10px;
+    background-color: beige;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.progress{
+    height: 100%;
+    background-color: red;
+    width: 0%;
+}
+
+/* result screen */
+
+#resultscn h1{
+    color: red;
+    margin-bottom: 30px;
+
+}
+
+.resultinfo{
+    background-color: beige;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.resultinfo p {
+    font-size: 1.2rem;
+    color: darkgrey;
+    margin-bottom: 1rem;
+
+}
+
+#resultmsg{
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: red;
+
+}
+
+button{
+    margin-top: 20px;
+    background-color: red;
+    color: whitesmoke;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover{
+    background-color: darkred;
+}
+
+/* responcive layout */
+
+@media(max-width:500){
+    .screen{
+        padding: 1rem;
+    }
+
+    #startscreen{
+        font-size: 2rem;
+    }
+
+    #qtext{
+        font-size: 1.3rem;
+    }
+
+    .answerbtn{
+        padding: 12px;
+    }
+
+    button{
+        padding: 12px  25px;
+        font-size: 1rem;
+    }
+}

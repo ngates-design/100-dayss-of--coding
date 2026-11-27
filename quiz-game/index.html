@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css?family=Huninn:regular" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <title>quizg game</title>
+</head>
+<body>
+<body>
+ <div class="con">
+<div class="screen active" id="startscreen">
+    <h1>Quiz Time !</h1>
+    <p id="startp"> - Test Your Knowledge - </p>
+    <button id="startbtn">start quiz</button>
+</div>
+
+<div class="screen" id="qscreen">
+    <div class="quizheader">
+        <h2 id="qtext">Question</h2>
+        <div class="quizinfo">
+            <p>questions 
+                <span id="currentq">1</span>
+                of <span id="totalq">5</span>
+            </p>
+
+            <p>
+                score: <span id="score">0</span>
+            </p>
+
+        </div>
+    </div>
+    <div id="answercon" class="answercon">
+        <!-- answer buttons from javascript -->
+    </div>
+    <div class="progressbar">
+        <div id="progress" class="progress"></div>
+    </div>
+</div>
+
+<div id="resultscn" class="screen">
+<h1>quiz results</h1>
+<div id="resultinfo">
+    <p>you scored: <span id="finalscore">
+        0
+    </span>out of <span id="maxscore">
+        5
+    </span></p>
+    <div id="resultmsg">good job</div>
+</div>
+<button id="restartbtn">restart quiz</button>
+</div>
+
+ </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
