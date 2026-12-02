@@ -1,0 +1,123 @@
+@import url(https://fonts.googleapis.com/css?family=Estedad:100,200,300,regular,500,600,700,800,900);
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Estedad', sans-serif;
+}
+
+body{
+    background: linear-gradient(180deg, aqua  , bisque );
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container{
+    width: 100%;
+    max-width: 600px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0px 15px rgb(227, 2, 193);
+}
+
+h1{
+    text-align: center;
+    color: #000;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+h1:after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50%;
+    height: 3px;
+    background-color: rgb(227, 2, 193);
+    border-radius: 5px;
+}   
+
+#generate-btn{
+    background: linear-gradient(65deg, rgb(227, 2, 193), rgb(15, 118, 197));
+    color: #fff;
+    border: none;
+    padding: 0.8rem 1.5rem;;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    font-size: 1rem;
+}
+
+#generate-btn:hover{
+    background: linear-gradient(65deg, rgb(15, 118, 197), rgb(227, 2, 193));
+    transform: translateY(-2px);
+    box-shadow: 0 6px 1px rgba(0, 0, 5, 0.3);
+}
+
+#generate-btn:hover:active{
+    transform: translateY(0);
+    box-shadow: 0 3px 1px rgba(0, 0, 5, 0.3);
+}
+
+    .pal-con{
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    }
+
+    .color-box{
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 0px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+    }
+
+    .color-box:hover{
+        transform: translateY(-5px);
+    }
+
+    .color{
+        
+        height: 120px;
+        padding: 1rem;
+    }
+
+    .color-info{
+        background-color: #fff;
+        padding: 0.7rem;
+        display:flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 0.9rem;
+
+    }
+
+    .hex-value{
+        font-weight: 500;
+        letter-spacing: 0.5px;
+    }
+
+    .copy-btn{
+        cursor: pointer;
+        color: rgb(4, 25, 79);
+        transition: color 0.2s;
+    }
+
+    .copy-btn:hover{
+        color: blue;
+
+    }
+
+    @media (max-width: 760){
+        .pal-con{
+            grid-template-columns: repeat(auto-fit,minmax(100px, 1fr));
+        }
+    }
